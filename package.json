@@ -1,0 +1,17 @@
+{
+    "name": "react-projects",
+    "version": "1.0.0",
+    "description": "Welcome to the React Projects repository! This repo contains a handful of small React applications. Each project lives in its own folder and includes the necessary React files (JSX, CSS, and main entry point).",
+    "main": "index.js",
+    "scripts": {
+        "build-all": "python deploy.py",
+        "push-to-gh-pages": "gh-pages -d dist",
+        "deploy": "npm run build-all && npm run push-to-gh-pages"
+    },
+    "keywords": [],
+    "author": "Leul Mulugeta",
+    "license": "MIT",
+    "devDependencies": {
+        "gh-pages": "^6.3.0"
+    }
+}

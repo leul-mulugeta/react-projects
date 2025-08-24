@@ -1,0 +1,19 @@
+#quote-box {
+    width: 50%;
+    max-width: 600px;
+    min-width: 300px;
+    margin: 0 auto;
+    padding: 1.5rem;
+}
+
+@media (max-width: 480px) {
+    #quote-box {
+        width: 90%;
+        padding: 1rem;
+    }
+
+    #quote-box .d-flex {
+        flex-direction: column;
+        gap: 0.5rem;
+    }
+}
